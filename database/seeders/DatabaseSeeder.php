@@ -16,7 +16,7 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        $authors = Author::factory(10)->create();
+        $authors = Author::factory(90)->create();
 
         Book::factory(30)->make()->each(function (Book $book) use ($authors) {
             $book->author_id = $authors->random()->id;
